@@ -1,7 +1,18 @@
 ---
+name: GHW
 description: Git workflow — topic branches; no rebase; SemVer tags; how to sync
 alwaysApply: true
 ---
+
+# GHW
+
+Git workflow for this repo: topic branches, no rebase, SemVer tags, and how to sync with remote.
+
+## When to use
+
+Use this skill when you want to work in projects that use git.
+
+# Instructions
 
 # Git workflow
 
