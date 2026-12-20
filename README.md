@@ -30,6 +30,22 @@ Key rules:
 
 ---
 
+## Architecture diagram
+
+```text
+ development (trunk)
+      ▲   │
+      │   └── topic branch: feature/<topic> | fix/<topic> | bugfix/<topic>
+      │         └─ PR into development ─▶ review ─▶ merge
+      │
+      └── release PR ─▶ main ─▶ annotated tag vMAJOR.MINOR.PATCH
+
+ Rules: never commit directly to main/development · never rebase
+        "sync git" = save + push current branch (not a bypass)
+```
+
+---
+
 ## Requirements
 
 - Git + [`gh`](https://cli.github.com/) authenticated to GitHub over SSH.
